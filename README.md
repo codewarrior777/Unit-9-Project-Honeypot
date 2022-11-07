@@ -33,7 +33,7 @@ Dionaea is a low-interaction honeypot that captures attack payloads and malware.
 A database administrator (DBA) or system administrator manages an RDBMS and determines the content, internal structure, and access strategy for an RDBMS, defines security and integrity, and monitors performance.
 
 
-*Be sure to upload session.json directly to this GitHub repo/branch in order to get full credit.*
+
 ![atacks_report1](https://user-images.githubusercontent.com/88735919/200204195-684ad733-c25f-4100-896e-efe1fe531d2e.gif)
 
 
