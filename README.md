@@ -23,8 +23,8 @@
 **Summary:** What is the RDBMS that MHN-Admin uses? What information does the exported JSON file record?
 ![honeypot_deployment](https://user-images.githubusercontent.com/88735919/200203020-b35b4dd3-83f4-4edc-b4fd-22a337381c3c.gif)
 
-
 *Be sure to upload session.json directly to this GitHub repo/branch in order to get full credit.*
+![atacks_report1](https://user-images.githubusercontent.com/88735919/200204195-684ad733-c25f-4100-896e-efe1fe531d2e.gif)
 
 
 ### Deploying Additional Honeypot(s) (Optional)
