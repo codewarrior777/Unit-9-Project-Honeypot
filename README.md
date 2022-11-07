@@ -16,13 +16,13 @@
 
 **Summary:** Briefly in your own words, what does dionaea do?
 
-![honeypot_deployment](https://user-images.githubusercontent.com/88735919/200202305-7e9b38c9-2166-40ac-af13-87e37d882733.gif)
 
 
 ### Database Backup (Required) 
 
 **Summary:** What is the RDBMS that MHN-Admin uses? What information does the exported JSON file record?
-![honeypot_deployment](https://user-images.githubusercontent.com/88735919/200202891-3f0eca66-79e3-459b-b407-22a0879f195e.gif)
+![honeypot_deployment](https://user-images.githubusercontent.com/88735919/200203020-b35b4dd3-83f4-4edc-b4fd-22a337381c3c.gif)
+
 
 *Be sure to upload session.json directly to this GitHub repo/branch in order to get full credit.*
 
@@ -36,17 +36,7 @@
 
 
 
-### Malware Capture and Identification (Optional)
 
-#### X Malware
-
-**Summary:** How did you find it? Which honeypot captured it? What does each malware do?
-
-MD5 Hash: *Run `md5sum` on the file and record the hash here.*
-
-SHA1 Hash: *Run `sha1sum` on the file and record the hash here.*
-
-<img src="x-malware.gif">
 
 ## Notes
 
