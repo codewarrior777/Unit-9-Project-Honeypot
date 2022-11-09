@@ -5,7 +5,7 @@
  ![Unit_9__Project_Honeypot (2)](https://user-images.githubusercontent.com/88735919/200746999-9c69299a-5613-4cab-847a-0fd769eb7ca1.png)
 
 
-**Time spent:** **32** hours spent in total
+**Time spent:** **48** hours spent in total
 
 **Objective:** Create a honeynet using MHN-Admin. Present your findings as if you were requested to give a brief report of the current state of Internet security. Assume that your audience is a current employer who is questioning why the company should allocate anymore resources to the IT security team.
 
