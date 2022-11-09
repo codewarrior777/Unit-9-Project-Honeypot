@@ -2,7 +2,7 @@
 
 
 
- ![Unit_9__Project_Honeypot](https://user-images.githubusercontent.com/88735919/200210758-ba54a237-0b4d-4353-a63d-5e241466a4e7.png)
+ ![Unit_9__Project_Honeypot (2)](https://user-images.githubusercontent.com/88735919/200746999-9c69299a-5613-4cab-847a-0fd769eb7ca1.png)
 
 
 **Time spent:** **32** hours spent in total
@@ -10,15 +10,16 @@
 **Objective:** Create a honeynet using MHN-Admin. Present your findings as if you were requested to give a brief report of the current state of Internet security. Assume that your audience is a current employer who is questioning why the company should allocate anymore resources to the IT security team.
 
 
-![MHN-Admin_Deployment_](https://user-images.githubusercontent.com/88735919/200210985-fe7d060d-c7d7-4c41-95af-5c92b8774140.png)
+![MHN-Admin_Deployment](https://user-images.githubusercontent.com/88735919/200747289-6bc888d3-a47e-41ea-be51-0c71f014e580.png)
+
 
 **Summary:**
 MHN is a centralized server for management and data collection of honeypots. MHN allows you to deploy sensors quickly and to collect data immediately, viewable from a neat web interface. Honeypot deploy scripts include several common honeypot technologies, including Snort, Cowrie, Dionaea, and glastopf, among others.MHN-admin was created in the gcloud platform.
 
 ![MHN_SERVER](https://user-images.githubusercontent.com/88735919/200200415-096b9f3b-11ec-41a3-b1c5-2c8b50a5b91b.gif)
 
-![Dionaea_Honeypot_Deployment__](https://user-images.githubusercontent.com/88735919/200211111-841038fd-339d-40d2-9246-cff1481781d7.png)
 
+![Dionaea_Honeypot_Deployment](https://user-images.githubusercontent.com/88735919/200747467-82dbbd98-5df1-4cd5-8a06-e94388091d7b.png)
 
 
 **Summary:** 
@@ -26,8 +27,8 @@ Dionaea is a low-interaction honeypot that captures attack payloads and malware.
 
 ![honeypot_deployment](https://user-images.githubusercontent.com/88735919/200203020-b35b4dd3-83f4-4edc-b4fd-22a337381c3c.gif)
 
-###  ![Database_Backup](https://user-images.githubusercontent.com/88735919/200211413-679c77a2-af6c-41fb-895b-fc0180a93b42.png)
 
+![Database__Backup](https://user-images.githubusercontent.com/88735919/200747618-bdb41963-988d-4013-b17c-137b7d96eae2.png)
 
 **Summary:**
 A database administrator (DBA) or system administrator manages an RDBMS and determines the content, internal structure, and access strategy for an RDBMS, defines security and integrity, and monitors performance.
@@ -38,7 +39,8 @@ A database administrator (DBA) or system administrator manages an RDBMS and dete
 
 
 
-![Deploying_Additional_Honeypot(s)](https://user-images.githubusercontent.com/88735919/200211499-cd936672-b94e-45b6-b534-d5aab9da52e7.png)
+
+![Deploying_Additional_Honeypot(s) (1)](https://user-images.githubusercontent.com/88735919/200747834-f6e38a63-61a7-4e20-9441-be0b439ccbd3.png)
 
 
 **Summary:**
